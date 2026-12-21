@@ -2,11 +2,12 @@
 
 ```mermaid
 flowchart LR
-    H[ChatGPT or Dot] --> A[Configured app or connector]
+    H["💬 ChatGPT<br/>● Dot"] --> A[Configured app or connector]
     A --> T[Secure tunnel when using a Mac-hosted app]
     T --> M[Our Projects service]
     H -. Separate connector option .-> X[Hosted GitHub connector]
-    X --> G[GitHub Projects and repository data]
+    X --> G
+    G@{ img: "https://raw.githubusercontent.com/primer/octicons/main/icons/mark-github-24.svg", label: "GitHub Projects and repository data", pos: "b", h: 28, constraint: "on" }
     L[Local Codex] --> C[Configured local CLI or MCP]
     C --> M
     M --> G
